@@ -67,6 +67,6 @@ catalog:
   turbo: 2.11.10
   typescript: 'npm:@typescript/typescript6@6.0.2'
   typescript-eslint: 8.72.1
-  vite: 8.3.5
+  vite: 8.3.7
   vitest: 5.0.5
   zod: 4.6.7
